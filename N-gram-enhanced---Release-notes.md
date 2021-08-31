@@ -10,6 +10,9 @@ Instructions pour l'installation de n-gram enhanced
 
 4. Renseigner le nom de la conversion pour laquelle vous voulez créer votre n-gram  (ou un mot contenu dans le nom pour des multiples conversions, ou laisser vide pour toutes les conversions)  `var ConversionTypeName = "Nom de la conversion à analyser"; `
 
+5. Exécuter le script
+
+
 Le fonctionnement est sinon similaire à la version originale de n-gram avec les ajouts suivants:
 
 - Les en-têtes de colonnes sont figées pour une meilleure lisibilité des tableaux
