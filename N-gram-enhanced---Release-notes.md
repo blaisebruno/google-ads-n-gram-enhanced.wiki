@@ -8,9 +8,7 @@ Instructions pour l'installation de n-gram enhanced
  
    `var spreadsheetUrl = "https://docs.google.com/spreadsheets/d/1d987MosgHeXgEUpbEQYRswQBTv1VdF2qu1eF3BY5B1Q/edit#gid=0";`
 
-4. Renseigner le nom de la conversion pour laquelle vous voulez créer votre n-gram  (ou un mot contenu dans le nom pour des multiples conversions, ou laisser vide pour toutes les conversions) 
-
-`var ConversionTypeName = "Nom de la conversion à analyser"; `
+4. Renseigner le nom de la conversion pour laquelle vous voulez créer votre n-gram  (ou un mot contenu dans le nom pour des multiples conversions, ou laisser vide pour toutes les conversions)  `var ConversionTypeName = "Nom de la conversion à analyser"; `
 
 Le fonctionnement est similaire à la version originale de n-gram avec les ajouts suivants:
 
