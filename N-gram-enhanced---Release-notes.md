@@ -1,0 +1,14 @@
+Instructions pour l'installation de n-gram enhanced
+
+1. Créer un nouveau Sheet (tableau) dans Google Sheet 
+
+2. Installer le script n-gram enhanced sur un compte Google Ads.
+
+3. Ajouter l'URL de votre tableau Google Sheet dans le script
+
+4. Renseigner le nom de la conversion pour laquelle vous voulez créer votre n-gram  (ou un mot contenu dans le nom pour des multiples conversions, ou laisser vide pour toutes les conversions)   => var ConversionTypeName = "Nom de la conversion"; 
+
+Le fonctionnement est similaire à la version originale de n-gram avec les ajouts suivants:
+
+- Les en-têtes de colonnes sont figées pour une meilleure lisibilité des tableaux
+- Les cellules contenant des valeurs de clé sont présentées avec un dégradé de couleur pour faciliter l'interprétation des résultats 
