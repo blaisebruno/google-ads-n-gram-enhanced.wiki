@@ -12,3 +12,4 @@ Le fonctionnement est similaire à la version originale de n-gram avec les ajout
 
 - Les en-têtes de colonnes sont figées pour une meilleure lisibilité des tableaux
 - Les cellules contenant des valeurs de clé sont présentées avec un dégradé de couleur pour faciliter l'interprétation des résultats 
+- Un problème a été réglé lorsqu'un nom de campagne n'était pas renseigné (analyse globale du compte)
