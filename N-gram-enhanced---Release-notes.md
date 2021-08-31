@@ -2,7 +2,7 @@ Instructions pour l'installation de n-gram enhanced
 
 1. Créer un nouveau Sheet (tableau) dans Google Sheet 
 
-2. Installer le script n-gram enhanced sur un compte Google Ads.
+2. Installer le script [n-gram enhanced](https://github.com/blaisebruno/google-ads-n-gram-enhanced/blob/main/n-gram%20byConversionType%201.0) sur un compte Google Ads.
 
 3. Ajouter l'URL de votre tableau Google Sheet dans le script
 
